@@ -1,5 +1,3 @@
--- Deobfuscated by 2zvh | discord.gg/syncrypt
-
 if getgenv().LoadScript then
 	print("[Teddy Hub] Script is already running")
 	return
